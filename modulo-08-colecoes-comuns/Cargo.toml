@@ -1,0 +1,18 @@
+[package]
+name = "modulo-08-colecoes-comuns"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[[bin]]
+name = "01_vetores"
+path = "src/bin/01_vetores.rs"
+
+[[bin]]
+name = "02_strings"
+path = "src/bin/02_strings.rs"
+
+[[bin]]
+name = "03_hashmaps"
+path = "src/bin/03_hashmaps.rs"

@@ -1,0 +1,18 @@
+[package]
+name = "modulo-10-genericos-traits-lifetimes"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[[bin]]
+name = "01_genericos"
+path = "src/bin/01_genericos.rs"
+
+[[bin]]
+name = "02_traits"
+path = "src/bin/02_traits.rs"
+
+[[bin]]
+name = "03_lifetimes"
+path = "src/bin/03_lifetimes.rs"

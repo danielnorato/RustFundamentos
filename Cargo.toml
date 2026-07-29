@@ -1,0 +1,25 @@
+[workspace]
+resolver = "2"
+
+members = [
+    "modulo-01-comecando",
+    "modulo-02-jogo-de-adivinhacao",
+    "modulo-03-conceitos-comuns",
+    "modulo-04-entendendo-ownership",
+    "modulo-05-structs",
+    "modulo-06-enums-e-match",
+    "modulo-07-modulos",
+    "modulo-08-colecoes-comuns",
+    "modulo-09-tratamento-de-erros",
+    "modulo-10-genericos-traits-lifetimes",
+    "modulo-11-testes",
+    "modulo-12-projeto-io-minigrep",
+    "modulo-13-recursos-funcionais",
+    "modulo-14-cargo-e-crates",
+    "modulo-15-ponteiros-inteligentes",
+    "modulo-16-concorrencia",
+    "modulo-17-orientacao-a-objetos",
+    "modulo-18-padroes-e-matching",
+    "modulo-19-recursos-avancados",
+    "modulo-20-servidor-web-multithread",
+]

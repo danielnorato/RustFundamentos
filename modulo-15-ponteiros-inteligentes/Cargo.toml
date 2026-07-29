@@ -1,0 +1,30 @@
+[package]
+name = "modulo-15-ponteiros-inteligentes"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[[bin]]
+name = "01_box"
+path = "src/bin/01_box.rs"
+
+[[bin]]
+name = "02_deref"
+path = "src/bin/02_deref.rs"
+
+[[bin]]
+name = "03_drop"
+path = "src/bin/03_drop.rs"
+
+[[bin]]
+name = "04_rc"
+path = "src/bin/04_rc.rs"
+
+[[bin]]
+name = "05_refcell"
+path = "src/bin/05_refcell.rs"
+
+[[bin]]
+name = "06_reference_cycles"
+path = "src/bin/06_reference_cycles.rs"

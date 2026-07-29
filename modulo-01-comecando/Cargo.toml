@@ -1,0 +1,14 @@
+[package]
+name = "modulo-01-comecando"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[[bin]]
+name = "01_ola_mundo"
+path = "src/bin/01_ola_mundo.rs"
+
+[[bin]]
+name = "02_ola_cargo"
+path = "src/bin/02_ola_cargo.rs"

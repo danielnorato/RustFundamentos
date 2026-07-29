@@ -1,0 +1,18 @@
+[package]
+name = "modulo-17-orientacao-a-objetos"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[[bin]]
+name = "01_oo_basics"
+path = "src/bin/01_oo_basics.rs"
+
+[[bin]]
+name = "02_trait_objects"
+path = "src/bin/02_trait_objects.rs"
+
+[[bin]]
+name = "03_state_pattern"
+path = "src/bin/03_state_pattern.rs"

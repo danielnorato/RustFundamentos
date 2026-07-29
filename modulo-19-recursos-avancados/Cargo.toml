@@ -1,0 +1,22 @@
+[package]
+name = "modulo-19-recursos-avancados"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[[bin]]
+name = "01_unsafe_rust"
+path = "src/bin/01_unsafe_rust.rs"
+
+[[bin]]
+name = "02_advanced_traits"
+path = "src/bin/02_advanced_traits.rs"
+
+[[bin]]
+name = "03_advanced_types"
+path = "src/bin/03_advanced_types.rs"
+
+[[bin]]
+name = "04_macros"
+path = "src/bin/04_macros.rs"

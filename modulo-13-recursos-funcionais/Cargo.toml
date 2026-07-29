@@ -1,0 +1,14 @@
+[package]
+name = "modulo-13-recursos-funcionais"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[[bin]]
+name = "01_closures"
+path = "src/bin/01_closures.rs"
+
+[[bin]]
+name = "02_iteradores"
+path = "src/bin/02_iteradores.rs"

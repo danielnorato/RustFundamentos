@@ -1,0 +1,18 @@
+[package]
+name = "modulo-18-padroes-e-matching"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[[bin]]
+name = "01_pattern_places"
+path = "src/bin/01_pattern_places.rs"
+
+[[bin]]
+name = "02_refutability"
+path = "src/bin/02_refutability.rs"
+
+[[bin]]
+name = "03_pattern_syntax"
+path = "src/bin/03_pattern_syntax.rs"

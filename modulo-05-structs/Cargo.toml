@@ -1,0 +1,18 @@
+[package]
+name = "modulo-05-structs"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[[bin]]
+name = "01_definindo_structs"
+path = "src/bin/01_definindo_structs.rs"
+
+[[bin]]
+name = "02_exemplo_retangulos"
+path = "src/bin/02_exemplo_retangulos.rs"
+
+[[bin]]
+name = "03_sintaxe_metodo"
+path = "src/bin/03_sintaxe_metodo.rs"

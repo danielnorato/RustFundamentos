@@ -1,0 +1,18 @@
+[package]
+name = "modulo-09-tratamento-de-erros"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[[bin]]
+name = "01_panic"
+path = "src/bin/01_panic.rs"
+
+[[bin]]
+name = "02_result"
+path = "src/bin/02_result.rs"
+
+[[bin]]
+name = "03_panic_vs_result"
+path = "src/bin/03_panic_vs_result.rs"

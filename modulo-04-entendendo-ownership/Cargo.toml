@@ -1,0 +1,18 @@
+[package]
+name = "modulo-04-entendendo-ownership"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[[bin]]
+name = "01_ownership"
+path = "src/bin/01_ownership.rs"
+
+[[bin]]
+name = "02_referencias_borrowing"
+path = "src/bin/02_referencias_borrowing.rs"
+
+[[bin]]
+name = "03_slices"
+path = "src/bin/03_slices.rs"

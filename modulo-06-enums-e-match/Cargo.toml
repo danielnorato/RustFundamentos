@@ -1,0 +1,18 @@
+[package]
+name = "modulo-06-enums-e-match"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[[bin]]
+name = "01_definindo_enums"
+path = "src/bin/01_definindo_enums.rs"
+
+[[bin]]
+name = "02_operador_match"
+path = "src/bin/02_operador_match.rs"
+
+[[bin]]
+name = "03_if_let"
+path = "src/bin/03_if_let.rs"

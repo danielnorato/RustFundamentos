@@ -1,0 +1,14 @@
+[package]
+name = "modulo-07-modulos"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[lib]
+name = "restaurante"
+path = "src/lib.rs"
+
+[[bin]]
+name = "01_modulos"
+path = "src/bin/01_modulos.rs"

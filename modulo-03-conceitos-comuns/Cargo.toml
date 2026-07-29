@@ -1,0 +1,26 @@
+[package]
+name = "modulo-03-conceitos-comuns"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[[bin]]
+name = "01_variaveis"
+path = "src/bin/01_variaveis.rs"
+
+[[bin]]
+name = "02_tipos_dados"
+path = "src/bin/02_tipos_dados.rs"
+
+[[bin]]
+name = "03_funcoes"
+path = "src/bin/03_funcoes.rs"
+
+[[bin]]
+name = "04_comentarios"
+path = "src/bin/04_comentarios.rs"
+
+[[bin]]
+name = "05_controle_fluxo"
+path = "src/bin/05_controle_fluxo.rs"
